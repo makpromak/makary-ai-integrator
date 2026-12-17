@@ -1,0 +1,118 @@
+{
+  "timestamp_utc": "2026-12-17T00:33:27Z",
+  "git_commit_sha": "0bcb42541cb9751b45aaff6e9cb52c5d00d810e3",
+  "github_repo_url": "https://github.com/makpromak/makary-ai-integrator",
+  "github_pages_url": "https://makpromak.github.io/makary-ai-integrator/",
+  "vps_target_dir": "/opt/makary-pro/releases/20261018T180149Z-59d88a99c86f4b4a8eaa592b451e3e23",
+  "vps_backup_path": "/opt/makary-pro/backups/2026-12-17-pre-integrator/",
+  "article_grid_contains_new_slug": true,
+  "total_urls_checked": 13,
+  "passed_urls": 13,
+  "failed_urls": 0,
+  "checks": [
+    {
+      "group": "makary_pro_v2",
+      "url": "https://makary.pro/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 77752,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_v2",
+      "url": "https://makary.pro/about/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 11988,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_v2",
+      "url": "https://makary.pro/articles/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 195120,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_v2",
+      "url": "https://makary.pro/assets/integrator/integrator.css",
+      "http_status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 30345,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_v2",
+      "url": "https://makary.pro/showcase/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 20375,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_v2",
+      "url": "https://makary.pro/showcase/favicon.svg",
+      "http_status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 624,
+      "ok": true
+    },
+    {
+      "group": "github_pages_v2",
+      "url": "https://github.com/makpromak/makary-ai-integrator",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 305179,
+      "ok": true
+    },
+    {
+      "group": "github_pages_v2",
+      "url": "https://makpromak.github.io/makary-ai-integrator/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 20375,
+      "ok": true
+    },
+    {
+      "group": "github_pages_v2",
+      "url": "https://makpromak.github.io/makary-ai-integrator/favicon.svg",
+      "http_status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 624,
+      "ok": true
+    },
+    {
+      "group": "github_pages_v2",
+      "url": "https://makpromak.github.io/makary-ai-integrator/app.js",
+      "http_status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 19010,
+      "ok": true
+    },
+    {
+      "group": "github_pages_v2",
+      "url": "https://makpromak.github.io/makary-ai-integrator/styles.css",
+      "http_status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 20409,
+      "ok": true
+    },
+    {
+      "group": "github_pages_v2",
+      "url": "https://makpromak.github.io/makary-ai-integrator/data/search-index.json",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 334330,
+      "ok": true
+    },
+    {
+      "group": "github_pages_v2",
+      "url": "https://makpromak.github.io/makary-ai-integrator/kit/install.md",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3768,
+      "ok": true
+    }
+  ]
+}
