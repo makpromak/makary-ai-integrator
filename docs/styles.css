@@ -780,6 +780,13 @@ html[data-theme="ceramic"] .runtime-btn {
   border: 1px solid var(--border);
 }
 
+.geo-copy,
+.geo-results-panel,
+.lead-info,
+.lead-form {
+  min-width: 0;
+}
+
 .geo-cli-row {
   display: flex;
   flex-wrap: wrap;
@@ -788,7 +795,8 @@ html[data-theme="ceramic"] .runtime-btn {
 }
 
 .geo-input {
-  flex: 1 1 220px;
+  flex: 1 1 200px;
+  min-width: 0;
   min-height: 44px;
   padding: 0 14px;
   border-radius: 12px;
@@ -800,6 +808,7 @@ html[data-theme="ceramic"] .runtime-btn {
 
 .geo-cli-box {
   margin: 0;
+  max-width: 100%;
   padding: 12px 14px;
   border-radius: 12px;
   background: var(--bg);
@@ -1091,5 +1100,55 @@ html[data-theme="ceramic"] .runtime-btn {
   }
   .copy-btn {
     width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .geo-cli-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .geo-cli-row .geo-input,
+  .geo-cli-row .btn {
+    width: 100%;
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 540px) {
+  .topbar-inner {
+    gap: 8px;
+  }
+  .brand {
+    gap: 8px;
+    flex: 1 1 auto;
+  }
+  .brand-text {
+    min-width: 0;
+  }
+  .brand-text strong {
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .brand-text span {
+    display: none;
+  }
+  .topbar-nav {
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 6px;
+  }
+  .topbar-nav .icon-btn {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+  .topbar-nav .btn {
+    min-height: 40px;
+    padding: 0 12px;
+    font-size: 13px;
+    white-space: nowrap;
   }
 }

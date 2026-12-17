@@ -13,18 +13,22 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const INDEX_PATH = path.resolve(__dirname, '..', 'docs', 'data', 'search-index.json');
 
-const SYNONYMS = {
-  '1c': ['1с', '1c'],
-  '1с': ['1c', '1с'],
-  'фз': ['fz', '152-fz', '152-фз'],
-  'fz': ['фз', '152-fz', '152-фз'],
-  '152': ['152-fz', '152-фз', 'dlp'],
-  'crm': ['amocrm', 'bitrix', 'срм'],
-  'seo': ['geo', 'wordstat', 'сео'],
-  'geo': ['llms', 'ai', 'гео'],
-  'звонки': ['call', 'asterisk', 'vt24', 'voice'],
-  'roi': ['экономика', '450', 'бюджет', 'окупаемость'],
-};
+const SYNONYM_GROUPS = [
+  ['1c', '1с'],
+  ['фз', 'fz', '152-fz', '152-фз', '152', 'dlp'],
+  ['crm', 'срм', 'amocrm', 'bitrix'],
+  ['seo', 'сео', 'wordstat', 'вордстат'],
+  ['geo', 'гео', 'llms', 'ai', 'нейропоиск'],
+  ['звонки', 'звонок', 'call', 'asterisk', 'vt24', 'voice'],
+  ['roi', 'рои', 'экономика', '450', 'бюджет', 'окупаемость'],
+];
+
+const SYNONYMS = {};
+for (const group of SYNONYM_GROUPS) {
+  for (const term of group) {
+    SYNONYMS[term] = group;
+  }
+}
 
 function tokenize(text) {
   const base = (text || '')
@@ -49,7 +53,10 @@ function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--json') opts.json = true;
-    else if (a === '--limit' && argv[i + 1]) opts.limit = Math.max(1, parseInt(argv[++i], 10) || 8);
+    else if (a === '--limit' && argv[i + 1] !== undefined) {
+      const parsed = Number.parseInt(argv[++i], 10);
+      opts.limit = Number.isNaN(parsed) ? 8 : Math.max(0, parsed);
+    }
     else if (a === '--category' && argv[i + 1]) opts.category = argv[++i];
     else if (!a.startsWith('--')) opts.queryParts.push(a);
   }
@@ -105,6 +112,7 @@ function main() {
       .map((it) => {
         let s = 0;
         s += scoreField(it.title, rawTokens, 4.5);
+        s += scoreField(it.title, qTokens, 2.5);
         s += scoreField((it.tags || []).join(' '), qTokens, 3.4);
         s += scoreField(it.category, qTokens, 2.2);
         s += scoreField(it.summary, qTokens, 2.4);
@@ -113,7 +121,7 @@ function main() {
         s += scoreField(it.body_text, qTokens, 1.0);
 
         // BM25-like IDF boost for rare matching terms
-        for (const qt of rawTokens) {
+        for (const qt of qTokens) {
           if (df[qt] > 0) {
             const hay = `${it.title} ${it.summary} ${it.body_text}`.toLowerCase().replace(/ё/g, 'е');
             if (hay.includes(qt)) {

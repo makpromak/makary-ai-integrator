@@ -282,8 +282,40 @@ function main() {
       errors.push(`--site-dir does not exist: ${SITE_DIR}`);
     } else {
       const manifest = checkJsonFile(path.join(SITE_DIR, 'articles', 'manifest.json'), 'site/articles/manifest.json');
-      if (manifest && typeof manifest.total === 'number' && manifest.total < 74) {
-        errors.push(`articles/manifest.json total (${manifest.total}) is lower than baseline 74`);
+      const manifestTotal = manifest?.counts?.total ?? manifest?.total;
+      if (manifest && typeof manifestTotal === 'number' && manifestTotal < 82) {
+        errors.push(`articles/manifest.json counts.total (${manifestTotal}) is lower than expected 82`);
+      }
+
+      const articlesIndexPath = path.join(SITE_DIR, 'articles', 'index.html');
+      if (fs.existsSync(articlesIndexPath)) {
+        const artHtml = fs.readFileSync(articlesIndexPath, 'utf8');
+        const gridStart = artHtml.indexOf('id="article-grid"');
+        const gridEnd = artHtml.indexOf('</section>', gridStart);
+        if (gridStart === -1 || gridEnd === -1) {
+          errors.push('site/articles/index.html missing #article-grid section');
+        } else {
+          const gridHtml = artHtml.slice(gridStart, gridEnd);
+          const cardCount = (gridHtml.match(/<article\b[^>]*class=["'][^"']*article-card/gi) || []).length;
+          if (cardCount < 81) {
+            errors.push(`site/articles/index.html #article-grid has ${cardCount} article cards, expected >= 81`);
+          }
+          const requiredSlugs = [
+            'geo-prodvizhenie-github-ii-agenty',
+            'vnedrenie-ii-1c-bez-sboev-152fz',
+            'ii-zvonki-lidogeneraciya-audit-crm',
+            'ekonomika-ii-450k-vmesto-60mln',
+            'samoobuchaushayasya-papka-biznesa',
+            'seo-zavod-700-statey-bez-slopa',
+            'korporativnyj-ii-zakrytyj-kontur-gigachat',
+            'ii-integrator-kak-vybrat-podryadchika',
+          ];
+          for (const slug of requiredSlugs) {
+            if (!gridHtml.includes(`/articles/${slug}/`)) {
+              errors.push(`site/articles/index.html #article-grid missing link to /articles/${slug}/`);
+            }
+          }
+        }
       }
       checkXmlSitemap(path.join(SITE_DIR, 'sitemap.xml'), 'site/sitemap.xml');
       checkRobotsTxt(path.join(SITE_DIR, 'robots.txt'), 'site/robots.txt');

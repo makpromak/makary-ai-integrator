@@ -166,10 +166,11 @@ function filterAndRender() {
 }
 
 function ndaLabel(status) {
-  if (status === 'anonymized' || status === 'anonymized-methodology' || status === 'anonymized-blueprint') {
+  const norm = String(status || '').toLowerCase().replace(/-/g, '_');
+  if (norm.includes('anonymized') || norm.includes('nda')) {
     return 'NDA-безопасный шаблон';
   }
-  if (status === 'public-brand') return 'Публичный кейс';
+  if (norm.startsWith('public_brand')) return 'Публичный кейс';
   return 'Открытый чертёж';
 }
 

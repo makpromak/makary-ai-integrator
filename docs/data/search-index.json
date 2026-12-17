@@ -1,7 +1,7 @@
 {
   "schema": "makary-ai-integrator/search-index/v1",
   "qdrant_compatible": true,
-  "generated_at": "2026-12-17T00:14:17.059Z",
+  "generated_at": "2026-12-17T00:31:33.826Z",
   "author": "Makary Ivonchik (Макарий Ивончик)",
   "portal": "https://makary.pro/",
   "showcase": "https://makpromak.github.io/makary-ai-integrator/",
