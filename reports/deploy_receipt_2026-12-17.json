@@ -1,0 +1,546 @@
+{
+  "timestamp_utc": "2026-12-17T00:24:16Z",
+  "git_commit_sha": "c1fb79198e255b52316e46218cc1e727b29bf9c2",
+  "github_repo_url": "https://github.com/makpromak/makary-ai-integrator",
+  "github_pages_url": "https://makpromak.github.io/makary-ai-integrator/",
+  "makary_pro_url": "https://makary.pro/",
+  "makary_pro_showcase_url": "https://makary.pro/showcase/",
+  "vps_target_dir": "/opt/makary-pro/releases/20261018T180149Z-59d88a99c86f4b4a8eaa592b451e3e23",
+  "vps_backup_path": "/opt/makary-pro/backups/2026-12-17-pre-integrator/",
+  "total_urls_checked": 59,
+  "passed_urls": 59,
+  "failed_urls": 0,
+  "checks": [
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 77752,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/about/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 11905,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/about/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 4423,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/showcase/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 20313,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/showcase/kit/install.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3768,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/showcase/data/search-index.json",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 334330,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/articles/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 176191,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/articles/manifest.json",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 61235,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/llms.txt",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 7437,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/llms-full.txt",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 8025,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/home.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 5082,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/sitemap.xml",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/xml; charset=utf-8",
+      "bytes": 9936,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/robots.txt",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 678,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/assets/integrator/integrator.css",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 29259,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/assets/integrator/integrator.js",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 30281,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/assets/integrator/img/nb-hero-architect.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 78256,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/assets/integrator/img/nb-1c-enterprise.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 77748,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/assets/integrator/img/nb-geo-agents.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 91078,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/assets/integrator/img/nb-voice-leads.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 67368,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_updated",
+      "url": "https://makary.pro/assets/integrator/img/nb-content-factory.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 68302,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/geo-prodvizhenie-github-ii-agenty/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 34763,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/geo-prodvizhenie-github-ii-agenty/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 8968,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/vnedrenie-ii-1c-bez-sboev-152fz/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 33914,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/vnedrenie-ii-1c-bez-sboev-152fz/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 8253,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/ii-zvonki-lidogeneraciya-audit-crm/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 34184,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/ii-zvonki-lidogeneraciya-audit-crm/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 8195,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/ekonomika-ii-450k-vmesto-60mln/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 34776,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/ekonomika-ii-450k-vmesto-60mln/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 8764,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/samoobuchaushayasya-papka-biznesa/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 34150,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/samoobuchaushayasya-papka-biznesa/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 7855,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/seo-zavod-700-statey-bez-slopa/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 33172,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/seo-zavod-700-statey-bez-slopa/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 7460,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/korporativnyj-ii-zakrytyj-kontur-gigachat/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 34259,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/korporativnyj-ii-zakrytyj-kontur-gigachat/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 8042,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/ii-integrator-kak-vybrat-podryadchika/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 33571,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_burning_articles",
+      "url": "https://makary.pro/articles/ii-integrator-kak-vybrat-podryadchika/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 7878,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_negotiated_md",
+      "url": "https://makary.pro/",
+      "request_header": "Accept: text/markdown",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 5082,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_negotiated_md",
+      "url": "https://makary.pro/about/",
+      "request_header": "Accept: text/markdown",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 4423,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/guides",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 48924,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/guides/revers",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 14518,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/8potok/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 24795,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/avatars",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 146118,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/avatars/index.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 8334,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/avatarstop",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 193824,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/uslugi",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 63748,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/homeistra/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 605,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/telematika/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 88961,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/privacy/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 14927,
+      "ok": true
+    },
+    {
+      "group": "makary_pro_preserved",
+      "url": "https://makary.pro/contract/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 6778,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://github.com/makpromak/makary-ai-integrator",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 300614,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 20313,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/kit/install.md",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3768,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/data/search-index.json",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 334330,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/assets/nb-hero-architect.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 78256,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/assets/nb-1c-enterprise.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 77748,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/assets/nb-geo-agents.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 91078,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/assets/nb-voice-leads.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 67368,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/assets/nb-content-factory.webp",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "image/webp",
+      "bytes": 68302,
+      "ok": true
+    },
+    {
+      "group": "github_and_pages",
+      "url": "https://makpromak.github.io/makary-ai-integrator/llms.txt",
+      "request_header": null,
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 15139,
+      "ok": true
+    }
+  ]
+}
