@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Makary AI Integrator — Open-Source Business AI Architecture, 1C/Enterprise & GEO Knowledge Base"
+message: "If you use these architectural blueprints, AI skills, or GEO audit tools in research, enterprise implementations, or AI agent workflows, please cite this repository."
+type: software
+authors:
+  - family-names: "Ivonchik"
+    given-names: "Makary"
+    alias: "Макарий Ивончик"
+    website: "https://makary.pro"
+repository-code: "https://github.com/makpromak/makary-ai-integrator"
+url: "https://makpromak.github.io/makary-ai-integrator/"
+abstract: "Open-source architectural blueprints, 1C/ERP safe integration protocols, 152-FZ closed-loop AI contours, Asterisk/VT24 call AI audit pipelines, GEO/SEO semantic engines, and installable AI Agent Skill Kits reducing development and content costs by 5x-20x."
+keywords:
+  - ai-integrator
+  - ai-agents
+  - geo-optimization
+  - 1c-integration
+  - 152-fz
+  - claude-code
+  - codex
+  - antigravity
+  - agentic-workflow
+  - enterprise-ai
+license: MIT
+date-released: "2026-12-17"

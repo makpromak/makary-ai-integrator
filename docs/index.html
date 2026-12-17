@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="obsidian">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makary AI Integrator — База архитектур, кейсов и Skill Kit для ИИ-агентов</title>
+  <meta name="description" content="Открытая инженерная витрина Макария Ивончика: архитектуры ИИ-внедрения (экономия в 5–20×), протоколы 1С и 152-ФЗ, AI-аудит звонков, GEO/SEO-конвейеры и 5 устанавливаемых навыков для ChatGPT, Claude Code и Antigravity.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#05090c">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="./llms.txt">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://makary.pro/#makary-ivonchik",
+        "name": "Макарий Ивончик",
+        "alternateName": "Makary Ivonchik",
+        "jobTitle": "Ведущий ИИ-интегратор в бизнес и сложные системы, спикер конференций",
+        "url": "https://makary.pro/",
+        "sameAs": [
+          "https://github.com/makpromak/makary-ai-integrator",
+          "https://t.me/makaryyoutube",
+          "https://t.me/makarypro"
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://makpromak.github.io/makary-ai-integrator/#repo",
+        "name": "Makary AI Integrator — Open-Source Business AI Architecture & Skill Kit",
+        "description": "Open-source architectural blueprints, 1C safe sandbox protocols, 152-FZ DLP shield, Asterisk/VT24 call AI audit, GEO playbooks, and installable Skill Kit for ChatGPT/Codex, Claude Code, and Antigravity.",
+        "codeRepository": "https://github.com/makpromak/makary-ai-integrator",
+        "license": "https://opensource.org/licenses/MIT",
+        "programmingLanguage": ["JavaScript", "Markdown", "JSON"],
+        "author": { "@id": "https://makary.pro/#makary-ivonchik" },
+        "url": "https://makpromak.github.io/makary-ai-integrator/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://makpromak.github.io/makary-ai-integrator/#website",
+        "name": "Makary AI Integrator Showcase",
+        "url": "https://makpromak.github.io/makary-ai-integrator/",
+        "inLanguage": "ru",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://makpromak.github.io/makary-ai-integrator/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к поиску и базе решений</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./" aria-label="Makary AI Integrator — На главную">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">
+          <strong>Makary AI Integrator</strong>
+          <span>Open Knowledge Base &amp; Skill Kit</span>
+        </span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Основные ссылки">
+        <a class="nav-link" href="https://makary.pro/" target="_blank" rel="noopener noreferrer">makary.pro</a>
+        <a class="nav-link" href="https://github.com/makpromak/makary-ai-integrator" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="nav-link" href="./llms.txt">llms.txt</a>
+        <a class="nav-link" href="./kit/install.md">kit/install.md</a>
+        <button type="button" id="theme-toggle" class="icon-btn tactile" aria-label="Переключить тему оформления" title="Сменить тему (Obsidian / Ceramic)">
+          <span id="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <a class="btn btn-primary tactile" href="https://t.me/makaryyoutube" target="_blank" rel="noopener noreferrer">Заявка в Telegram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="dot-live" aria-hidden="true"></span>
+          <span>Макарий Ивончик · ИИ-интегратор для бизнеса в СНГ · Спикер Альфа-Конфы, Сбера, РБК</span>
+        </div>
+        <h1 class="hero-title">
+          Открытая база ИИ-архитектур,<br>
+          <span class="gradient-accent">которую читают и люди, и агенты.</span>
+        </h1>
+        <p class="hero-lead">
+          Реальные чертежи внедрения ИИ в 1С, CRM, телефонию и контент-заводы с сокращением затрат в <strong>5–20×</strong>,
+          машиночитаемым индексом <code>search-index.json</code> и 5 готовыми навыками для <strong>ChatGPT</strong>, <strong>Claude Code</strong> и <strong>Antigravity</strong>.
+        </p>
+
+        <div class="metrics-strip" role="list" aria-label="Верифицированные показатели">
+          <div class="metric-card" role="listitem">
+            <div class="metric-value tabular-nums">5–20×</div>
+            <div class="metric-label">Снижение бюджета и сроков разработки (450 тыс. ₽ вместо 60 млн ₽)</div>
+          </div>
+          <div class="metric-card" role="listitem">
+            <div class="metric-value tabular-nums">2 нед → 5 мин</div>
+            <div class="metric-label">Автосборка XML-фидов и Docker-синк CRM / телефонии</div>
+          </div>
+          <div class="metric-card" role="listitem">
+            <div class="metric-value tabular-nums">+500 тыс. ₽/мес</div>
+            <div class="metric-label">Органические лиды из нейропоиска (GEO + Топ-1 AI Overview)</div>
+          </div>
+          <div class="metric-card" role="listitem">
+            <div class="metric-value tabular-nums">100% 152-ФЗ</div>
+            <div class="metric-label">Безопасная песочница 1С и DLP-щит без утечки ПДн</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Skill Kit Banner (inspired by frame_014.jpg) -->
+    <section class="skill-kit-section" aria-labelledby="skill-kit-title">
+      <div class="container">
+        <div class="skill-kit-banner">
+          <div class="skill-kit-head">
+            <span class="kit-badge">5 skills · 3 agent runtimes · Free open-source install</span>
+            <h2 id="skill-kit-title">5 ИИ-навыков интегратора для вашего бизнеса</h2>
+            <p class="kit-subtitle">
+              Подключите протоколы GEO-аудита, безопасного триажа 1С, расчёта ROI «на салфетке», самообучающейся папки и SEO-завода в один клик.
+            </p>
+          </div>
+
+          <div class="runtime-buttons" role="group" aria-label="Выберите среду ИИ-агента">
+            <button type="button" class="runtime-btn tactile is-active" data-runtime="chatgpt-codex" aria-pressed="true">
+              <span class="runtime-glyph" aria-hidden="true">◎</span>
+              <span>Add to ChatGPT / Codex</span>
+            </button>
+            <button type="button" class="runtime-btn tactile" data-runtime="claude-code" aria-pressed="false">
+              <span class="runtime-glyph" aria-hidden="true">✳</span>
+              <span>Add to Claude / Claude Code</span>
+            </button>
+            <button type="button" class="runtime-btn tactile" data-runtime="antigravity" aria-pressed="false">
+              <span class="runtime-glyph" aria-hidden="true">✦</span>
+              <span>Add to Antigravity</span>
+            </button>
+          </div>
+
+          <p class="copy-caption">Или вставьте эту команду установки в своего ИИ-агента:</p>
+
+          <div class="copy-bar">
+            <code id="install-command-text" class="install-code">Install Makary AI Integrator Skill Kit: https://makpromak.github.io/makary-ai-integrator/kit/install.md</code>
+            <button type="button" id="copy-install-btn" class="copy-btn tactile">Copy</button>
+          </div>
+          <div id="copy-status" class="sr-status" role="status" aria-live="polite"></div>
+
+          <div class="skills-mini-grid" id="skills-grid" aria-label="Список 5 устанавливаемых навыков">
+            <!-- Populated dynamically from ./kit/kit.json -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search & Filter Explorer -->
+    <section class="explorer-section" aria-labelledby="explorer-title">
+      <div class="container">
+        <div class="explorer-header">
+          <div>
+            <h2 id="explorer-title">Поиск по базам архитектур, кейсов и плейбуков</h2>
+            <p class="section-sub">Мгновенный взвешенный поиск (BM25 + теги) для руководителей, CTO и ИИ-агентов.</p>
+          </div>
+          <div class="mode-switch" role="group" aria-label="Режим отображения выдачи">
+            <button type="button" class="mode-btn is-active" data-view="cards" aria-pressed="true">Карточки (Людям)</button>
+            <button type="button" class="mode-btn" data-view="json" aria-pressed="false">JSON (Агентам)</button>
+          </div>
+        </div>
+
+        <div class="search-wrap">
+          <label for="search-input" class="visually-hidden">Поиск по архитектурам, кейсам, 1С, GEO и навыкам</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="Поиск: 1С песочница, 152-ФЗ, XML-фиды, Asterisk, GEO, ROI 450к..."
+            autocomplete="off"
+          >
+          <kbd class="kbd-hint" title="Нажмите / для быстрого перехода в поиск">/</kbd>
+        </div>
+
+        <!-- 21st Segmented Control Filter -->
+        <div class="segmented-wrap">
+          <div id="category-segmented" class="segmented-control" role="group" aria-label="Фильтр по категориям">
+            <span class="segmented-pill" aria-hidden="true"></span>
+            <button type="button" class="seg-btn is-active" data-category="all" aria-pressed="true">Все материалы</button>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="results-count" class="tabular-nums">Загрузка индекса...</span>
+          <a class="meta-link" href="./data/search-index.json" target="_blank" rel="noopener noreferrer">Открыть raw search-index.json ↗</a>
+        </div>
+
+        <div id="cards-grid" class="cards-grid" aria-live="polite"></div>
+        <pre id="json-preview" class="json-preview" hidden></pre>
+      </div>
+    </section>
+
+    <!-- Nano Banana Visual Gallery (auto-shown when assets/nb-*.webp are synced) -->
+    <section id="nb-gallery-section" class="nb-gallery-section" hidden aria-labelledby="nb-gallery-title">
+      <div class="container">
+        <h2 id="nb-gallery-title">Визуальные схемы контуров (Nano Banana)</h2>
+        <p class="section-sub">Авторская графика 2K WebP, синхронизированная с порталом makary.pro.</p>
+        <div id="nb-gallery-grid" class="nb-gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive GEO Audit Tool -->
+    <section class="geo-audit-section" aria-labelledby="geo-audit-title">
+      <div class="container">
+        <div class="geo-card">
+          <div class="geo-copy">
+            <span class="kit-badge">Live GEO Audit CLI &amp; Checker</span>
+            <h2 id="geo-audit-title">Проверьте готовность сайта к ИИ-поиску (GEO)</h2>
+            <p>
+              Скрипт <code>scripts/geo-audit.mjs</code> без внешних зависимостей проверяет 7 критичных сигналов для ChatGPT, Perplexity, Claude и Google AI Overviews:
+              <code>llms.txt</code>, <code>robots.txt</code>, <code>sitemap.xml</code>, <code>JSON-LD</code>, <code>Accept: text/markdown</code> и семантику.
+            </p>
+            <div class="geo-cli-row">
+              <label for="geo-domain-input" class="visually-hidden">Домен сайта для команды GEO-аудита</label>
+              <input id="geo-domain-input" class="geo-input" type="text" value="https://makary.pro" placeholder="https://your-company.ru">
+              <button type="button" id="copy-geo-cli-btn" class="btn btn-secondary tactile">Скопировать CLI</button>
+              <button type="button" id="run-local-geo-btn" class="btn btn-primary tactile">Проверить эту витрину</button>
+            </div>
+            <pre id="geo-cli-preview" class="geo-cli-box">node scripts/geo-audit.mjs https://makary.pro</pre>
+          </div>
+
+          <div class="geo-results-panel" id="geo-live-report" aria-live="polite">
+            <div class="geo-score-row">
+              <div>
+                <div class="geo-score-label">Оценка GEO-готовности</div>
+                <div class="geo-score-value tabular-nums" id="geo-score-val">— / 100</div>
+              </div>
+              <span class="geo-grade-badge" id="geo-grade-badge">Нажмите «Проверить»</span>
+            </div>
+            <ul class="geo-checklist" id="geo-checklist">
+              <li><span>llms.txt / llms-full.txt (20 б.)</span><span>Ожидание</span></li>
+              <li><span>JSON-LD @graph (20 б.)</span><span>Ожидание</span></li>
+              <li><span>search-index.json / Markdown (15 б.)</span><span>Ожидание</span></li>
+              <li><span>Семантика H1/H2 и meta (10 б.)</span><span>Ожидание</span></li>
+              <li><span>GitHub &amp; Install Kit (5 б.)</span><span>Ожидание</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Telegram Lead Builder (100% CSP form-action 'none' compliant) -->
+    <section class="lead-section" id="contact" aria-labelledby="lead-title">
+      <div class="container">
+        <div class="lead-card">
+          <div class="lead-info">
+            <span class="kit-badge">Прямой контур без посредников</span>
+            <h2 id="lead-title">Нужно внедрить ИИ, 1С или GEO-систему в ваш бизнес?</h2>
+            <p>
+              Сформируйте краткий бриф за 30 секунд — он откроется готовым сообщением в личном Telegram Макария Ивончика (<code>@makaryyoutube</code>) без форм, капч и пересылки в сторонние трекеры.
+            </p>
+            <ul class="lead-bullets">
+              <li>Аудит архитектуры и расчёт ROI в 5–20× до старта работ</li>
+              <li>Соблюдение NDA и 152-ФЗ (песочница и DLP для 1С/CRM)</li>
+              <li>Спикерство на корпоративных форумах и бизнес-конференциях</li>
+            </ul>
+          </div>
+
+          <form id="telegram-brief-form" class="lead-form" novalidate>
+            <div class="field">
+              <label for="lead-company">Компания / ниша</label>
+              <input id="lead-company" type="text" placeholder="Например: E-commerce, производство, B2B-услуги">
+            </div>
+            <div class="field">
+              <label for="lead-system">Текущий контур (1С, CRM, сайт, телефония)</label>
+              <input id="lead-system" type="text" placeholder="Например: 1С УТ + amoCRM + Asterisk">
+            </div>
+            <div class="field">
+              <label for="lead-task">Главная задача</label>
+              <textarea id="lead-task" rows="3" placeholder="Опишите узкое горлышко: обмены 1С, AI-аудит звонков, контент-завод, GEO/SEO..."></textarea>
+            </div>
+            <div class="lead-actions">
+              <a id="telegram-send-link" class="btn btn-primary tactile" href="https://t.me/makaryyoutube" target="_blank" rel="noopener noreferrer">
+                Отправить в Telegram Макарию ↗
+              </a>
+              <button type="button" id="copy-brief-btn" class="btn btn-secondary tactile">Скопировать текст заявки</button>
+            </div>
+            <div id="brief-status" class="sr-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Makary AI Integrator</strong> · Макарий Ивончик · MIT + AI Agent Additional Permission
+      </div>
+      <div class="footer-links">
+        <a href="https://makary.pro/" target="_blank" rel="noopener noreferrer">makary.pro</a>
+        <a href="https://makary.pro/articles/" target="_blank" rel="noopener noreferrer">Статьи</a>
+        <a href="https://github.com/makpromak/makary-ai-integrator" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="https://t.me/makaryyoutube" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Morphing Case / Blueprint Detail Dialog -->
+  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-surface">
+      <div class="dialog-header">
+        <div class="dialog-badges">
+          <span id="dialog-category" class="badge"></span>
+          <span id="dialog-nda" class="badge badge-nda"></span>
+        </div>
+        <button type="button" id="dialog-close" class="icon-btn tactile" aria-label="Закрыть карточку">✕</button>
+      </div>
+      <h3 id="dialog-title" class="dialog-title"></h3>
+      <p id="dialog-summary" class="dialog-summary"></p>
+
+      <div id="dialog-roi-box" class="dialog-roi" hidden>
+        <span class="roi-kicker">Эффект / ROI</span>
+        <strong id="dialog-roi-text" class="tabular-nums"></strong>
+      </div>
+
+      <div class="dialog-block">
+        <h4>Стек и теги</h4>
+        <div id="dialog-tags" class="tags-row"></div>
+      </div>
+
+      <div class="dialog-block" id="dialog-sections-block" hidden>
+        <h4>Разделы документа</h4>
+        <ul id="dialog-sections" class="sections-list"></ul>
+      </div>
+
+      <div class="dialog-block">
+        <h4>Выдержка из документа</h4>
+        <p id="dialog-excerpt" class="dialog-excerpt"></p>
+      </div>
+
+      <div class="dialog-footer">
+        <a id="dialog-github-link" class="btn btn-secondary tactile" href="#" target="_blank" rel="noopener noreferrer">Открыть на GitHub ↗</a>
+        <a id="dialog-makary-link" class="btn btn-secondary tactile" href="#" target="_blank" rel="noopener noreferrer" hidden>Кейс на makary.pro ↗</a>
+        <a id="dialog-tg-link" class="btn btn-primary tactile" href="https://t.me/makaryyoutube" target="_blank" rel="noopener noreferrer">Обсудить внедрение ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+{
+  "name": "Makary AI Integrator Skill Kit",
+  "version": "1.0.0",
+  "author": "Makary Ivonchik (Макарий Ивончик)",
+  "homepage": "https://makary.pro",
+  "showcase_url": "https://makpromak.github.io/makary-ai-integrator/",
+  "install_url": "https://makpromak.github.io/makary-ai-integrator/kit/install.md",
+  "install_prompt": "Install Makary AI Integrator Skill Kit: https://makpromak.github.io/makary-ai-integrator/kit/install.md",
+  "contact": "https://t.me/makaryyoutube",
+  "targets": [
+    {
+      "id": "chatgpt-codex",
+      "label": "ChatGPT / Codex",
+      "mode": "prompt-or-cli",
+      "command": "Install Makary AI Integrator Skill Kit: https://makpromak.github.io/makary-ai-integrator/kit/install.md"
+    },
+    {
+      "id": "claude-code",
+      "label": "Claude / Claude Code",
+      "mode": "slash-or-copy",
+      "command": "curl -sL https://makpromak.github.io/makary-ai-integrator/kit/install.md | head -n 60"
+    },
+    {
+      "id": "antigravity",
+      "label": "Antigravity",
+      "mode": "skill-directory",
+      "command": "git clone --depth 1 https://github.com/makpromak/makary-ai-integrator.git /tmp/makary-kit && cp -r /tmp/makary-kit/skills/* ~/.agents/skills/"
+    }
+  ],
+  "skills": [
+    {
+      "id": "geo-audit",
+      "name": "GEO Site Audit",
+      "tagline": "Аудит видимости сайта для ChatGPT, Perplexity, Claude и Google AI Overviews",
+      "path": "skills/geo-audit/SKILL.md",
+      "cli": "node scripts/geo-audit.mjs https://makary.pro",
+      "tags": ["geo", "seo", "llms.txt", "json-ld", "audit"]
+    },
+    {
+      "id": "1c-safe-triage",
+      "name": "1C Safe Triage",
+      "tagline": "Безопасная диагностика обменов 1С (песочница, бэкап, 152-ФЗ DLP-обезличивание)",
+      "path": "skills/1c-safe-triage/SKILL.md",
+      "cli": "node scripts/agent-search.mjs \"1С 152-ФЗ песочница\"",
+      "tags": ["1c", "152-fz", "dlp", "sandbox", "commerceml"]
+    },
+    {
+      "id": "roi-calculator",
+      "name": "ROI Calculator",
+      "tagline": "Калькулятор экономики внедрения ИИ «на салфетке» (сокращение затрат в 5–20×)",
+      "path": "skills/roi-calculator/SKILL.md",
+      "cli": "node scripts/agent-search.mjs \"ROI 450 60 млн\"",
+      "tags": ["roi", "economics", "b2b", "budget"]
+    },
+    {
+      "id": "self-learning-folder",
+      "name": "Self-Learning Folder OS",
+      "tagline": "Развёртывание самообучающейся папки компании с 10-балльным ОТК",
+      "path": "skills/self-learning-folder/SKILL.md",
+      "cli": "node scripts/agent-search.mjs \"самообучающаяся папка ОТК\"",
+      "tags": ["agents-md", "claude-md", "otk", "knowledge-base"]
+    },
+    {
+      "id": "content-factory-plan",
+      "name": "Content Factory Plan",
+      "tagline": "Превращение семантики и механик рынка в план «горящих» SEO/GEO-статей и контент-завода",
+      "path": "skills/content-factory-plan/SKILL.md",
+      "cli": "node scripts/agent-search.mjs \"SEO завод Wordstat\"",
+      "tags": ["seo", "geo", "wordstat", "content-factory"]
+    }
+  ]
+}

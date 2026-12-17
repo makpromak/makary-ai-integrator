@@ -1,0 +1,212 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-17T00:15:00Z",
+  "author": "Worker M1 (Research, Wordstat & Case/NDA Registry)",
+  "summary": "1-to-1 mapping of external market research findings (VC.ru top cases, YouTube/Reels leaders, Dg9Vx2EhFIE_0 video system, and Novice/Vibe-coder/Pro-engineer patterns) to concrete implementations on makary.pro and makpromak/makary-ai-integrator.",
+  "mechanics": [
+    {
+      "id": "M-01",
+      "source_channel": "Video Dg9Vx2EhFIE_0 + GitHub Top AI Repos",
+      "tier": "Pro Engineer / GEO",
+      "observed_mechanic": "GitHub open-source repo as GEO engine ('water for AI agents') with numbered folders, 20 search topics, CITATION.cff, license clarity, and homepage link.",
+      "why_it_wins": "LLM agents and coding assistants (ChatGPT Search, Perplexity, Claude Code, Codex) index structured GitHub repos far more reliably than JS-heavy marketing sites.",
+      "makary_pro_implementation": "Bidirectional link from hero/showcase section and llms.txt to makpromak/makary-ai-integrator + mirrored live catalog at https://makary.pro/showcase/.",
+      "github_showcase_implementation": "Structured repo tree (0_Workflows_and_Pipelines .. 5_Call_and_Lead_Systems, skills/, research/), CITATION.cff, ADDITIONAL-PERMISSION.md, 20 targeted topics, homepage URL.",
+      "target_files": [
+        "README.md",
+        "CITATION.cff",
+        "llms.txt",
+        "makary.pro/showcase/"
+      ]
+    },
+    {
+      "id": "M-02",
+      "source_channel": "Video Dg9Vx2EhFIE_0 (frames 014-015)",
+      "tier": "Vibe-Coder / Pro Engineer",
+      "observed_mechanic": "1-Click AI Agent Skill Kit installer with dedicated 'Add to ChatGPT / Codex' and 'Add to Claude / Claude Code' buttons plus copyable setup URL.",
+      "why_it_wins": "Removes friction to 10 seconds: visitors immediately experience the author's engineering quality inside their own AI workspace.",
+      "makary_pro_implementation": "Interactive Skill Kit card on makary.pro linking to canonical install.md and showcasing 5 free diagnostic/productivity skills.",
+      "github_showcase_implementation": "skills/kit.json + canonical skills/install.md auto-synced to docs/kit/install.md with 1-click Copy buttons for ChatGPT/Codex, Claude Code, and Antigravity.",
+      "target_files": [
+        "skills/kit.json",
+        "skills/install.md",
+        "docs/index.html",
+        "docs/app.js"
+      ]
+    },
+    {
+      "id": "M-03",
+      "source_channel": "Video Dg9Vx2EhFIE_0 (frame 015 + audio 1:03)",
+      "tier": "Vibe-Coder / Business Owner",
+      "observed_mechanic": "Actionable GEO-audit skill that inspects any site and returns concrete visibility gaps + strategy instead of passive PDF advice.",
+      "why_it_wins": "Proves technical superiority immediately and exposes the exact visibility problem the user will pay the integrator to solve.",
+      "makary_pro_implementation": "Dedicated burning article geo-prodvizhenie-github-ii-agenty + live CTA to run Makary's GEO audit on the visitor's domain.",
+      "github_showcase_implementation": "skills/geo-audit/SKILL.md + zero-dependency runnable CLI scripts/geo-audit.mjs checking llms.txt, robots.txt AI bots, JSON-LD, and Accept: text/markdown.",
+      "target_files": [
+        "skills/geo-audit/SKILL.md",
+        "scripts/geo-audit.mjs",
+        "makary.pro/articles/geo-prodvizhenie-github-ii-agenty/"
+      ]
+    },
+    {
+      "id": "M-04",
+      "source_channel": "Video Dg9Vx2EhFIE_0 (frame 010)",
+      "tier": "Novice / Vibe-Coder / Pro",
+      "observed_mechanic": "Interactive 'From Database' searchable web catalog over Qdrant/structured repo data with category tabs, unit/rate metrics, and instant selection.",
+      "why_it_wins": "Bridges human-friendly Apple-clean browsing with machine-readable vector/JSON search so non-technical CEOs never bounce off raw GitHub folders.",
+      "makary_pro_implementation": "Segmented Control case filter (#35020 pattern) + Morphing Case <dialog> (#1438 pattern) on makary.pro main page + /showcase/ mirror.",
+      "github_showcase_implementation": "docs/data/search-index.json (Qdrant-compatible payload + BM25/tag tokens) + sub-20ms client search in docs/app.js + CLI scripts/agent-search.mjs.",
+      "target_files": [
+        "scripts/build-index.mjs",
+        "scripts/agent-search.mjs",
+        "docs/index.html",
+        "docs/app.js",
+        "makary.pro/index.html"
+      ]
+    },
+    {
+      "id": "M-05",
+      "source_channel": "VC.ru Top AI Cases (50K-300K reads)",
+      "tier": "Business Owner / CTO",
+      "observed_mechanic": "Hard P&L headline + 'Before vs After' ruble/time comparison table (e.g., 450K RUB vs 60M RUB, 10x cost drop, 2 weeks -> 5 minutes).",
+      "why_it_wins": "40-44% of companies cannot calculate AI ROI; concrete ruble math and honest comparisons convert skeptical B2B decision-makers.",
+      "makary_pro_implementation": "Hero KPI strip (5-20x cost reduction), burning article ekonomika-ii-450k-vmesto-60mln, and ROI comparison tables inside case dialogs.",
+      "github_showcase_implementation": "2_Case_Blueprints/*.md YAML frontmatter metrics & roi_multiplier + skills/roi-calculator/SKILL.md ('Calculator on a napkin').",
+      "target_files": [
+        "2_Case_Blueprints/01_righthall_system.md",
+        "2_Case_Blueprints/13_kitchen_contractor_optimization.md",
+        "skills/roi-calculator/SKILL.md",
+        "makary.pro/articles/ekonomika-ii-450k-vmesto-60mln/"
+      ]
+    },
+    {
+      "id": "M-06",
+      "source_channel": "VC.ru / Habr Engineering Deep-Dives",
+      "tier": "Pro Engineer / CTO",
+      "observed_mechanic": "Honest caveats section ('Where AI hallucinates & how we engineered guardrails') instead of '0% error AI hype'.",
+      "why_it_wins": "Builds immediate CTO/enterprise trust by showing deterministic boundaries: code holds numbers/1C writes while 2nd-contour OTK audits 100% of LLM outputs.",
+      "makary_pro_implementation": "Two-contour OTK architecture section, 1C Sandbox+Backup protocol in burning articles, and 7-question contractor checklist.",
+      "github_showcase_implementation": "1_AI_INSTRUCTIONS/ (OTK 10-point rubric), 4_1C_and_Enterprise_Integrations/, and skills/1c-safe-triage/SKILL.md.",
+      "target_files": [
+        "1_AI_INSTRUCTIONS/",
+        "4_1C_and_Enterprise_Integrations/",
+        "skills/1c-safe-triage/SKILL.md",
+        "makary.pro/articles/ii-integrator-kak-vybrat-podryadchika/"
+      ]
+    },
+    {
+      "id": "M-07",
+      "source_channel": "VC.ru Bookmark Magnets + Makary 3-level practice",
+      "tier": "Vibe-Coder / Business Owner",
+      "observed_mechanic": "Downloadable operational system ('Self-learning company folder' with CLAUDE.md, JOURNAL.md, bad-examples.md, OTK) that turns chats into permanent corporate memory.",
+      "why_it_wins": "Addresses the top pain of AI adopters: context loss across sessions and vendor lock-in if an AI cloud is blocked.",
+      "makary_pro_implementation": "Dedicated burning article samoobuchaushayasya-papka-biznesa + core service module for B2B teams.",
+      "github_showcase_implementation": "skills/self-learning-folder/SKILL.md + 1_AI_INSTRUCTIONS/ templates ready to deploy into any business workspace.",
+      "target_files": [
+        "1_AI_INSTRUCTIONS/",
+        "skills/self-learning-folder/SKILL.md",
+        "makary.pro/articles/samoobuchaushayasya-papka-biznesa/"
+      ]
+    },
+    {
+      "id": "M-08",
+      "source_channel": "YouTube RU SERP 2026-12-10 (327K-1.2M views vs 20-118 views)",
+      "tier": "Enterprise / Gov / CISO",
+      "observed_mechanic": "Sovereign AI & 152-FZ compliance hook ('15-20M RUB fine / 1-3% turnover penalty for staff pasting PDn into public clouds') paired with concrete closed-loop architecture.",
+      "why_it_wins": "Massive organic demand + zero quality competition from boring Zoom-recording integrators.",
+      "makary_pro_implementation": "Burning articles vnedrenie-ii-1c-bez-sboev-152fz & korporativnyj-ii-zakrytyj-kontur-gigachat + anonymized 152-FZ DLP shield showcase.",
+      "github_showcase_implementation": "2_Case_Blueprints/11_closed_loop_152fz_dlp.md + 4_1C_and_Enterprise_Integrations/ (strictly anonymized architectural blueprint).",
+      "target_files": [
+        "2_Case_Blueprints/11_closed_loop_152fz_dlp.md",
+        "4_1C_and_Enterprise_Integrations/",
+        "makary.pro/articles/korporativnyj-ii-zakrytyj-kontur-gigachat/"
+      ]
+    },
+    {
+      "id": "M-09",
+      "source_channel": "VC.ru Sales & Voice AI Cases + RIGHTHALL amoCRM Audit",
+      "tier": "Sales Director / CEO",
+      "observed_mechanic": "Inbound/outbound call routing + 100% AI call audit in CRM (comparing real call transcripts against CRM deal cards to recover dropped leads) without spam-robocall positioning.",
+      "why_it_wins": "Directly recovers lost revenue from existing ad spend while avoiding reputational rejection of spam cold-calling.",
+      "makary_pro_implementation": "Service block #05 (Calls, Leadgen & AI-ROP in CRM) + burning article ii-zvonki-lidogeneraciya-audit-crm.",
+      "github_showcase_implementation": "5_Call_and_Lead_Systems/ + RIGHTHALL VT24/amoCRM/Asterisk call-audit blueprint.",
+      "target_files": [
+        "5_Call_and_Lead_Systems/",
+        "2_Case_Blueprints/01_righthall_system.md",
+        "makary.pro/articles/ii-zvonki-lidogeneraciya-audit-crm/"
+      ]
+    },
+    {
+      "id": "M-10",
+      "source_channel": "VC.ru GEO/SEO Shifts + Makary HiFi/Avatars Case (+500K/mo)",
+      "tier": "Marketing Director / SEO / AI Agent",
+      "observed_mechanic": "Zero-click GEO architecture: clean semantic HTML, llms.txt, llms-full.txt, Accept: text/markdown negotiation, JSON-LD @graph, and robots.txt explicitly allowing AI crawlers.",
+      "why_it_wins": "Proves that even simple HTML outperforms heavy JS in AI Overviews & ChatGPT Search (+500K RUB/mo verified organic leads).",
+      "makary_pro_implementation": "Full GEO layer on makary.pro (/llms.txt, /llms-full.txt, /home.md, /about/index.md, 8 new .md article mirrors, /sitemap.xml) + burning article seo-zavod-700-statey-bez-slopa.",
+      "github_showcase_implementation": "3_GEO_SEO_Playbooks/ + skills/content-factory-plan/SKILL.md + llms.txt generated by build-index.mjs.",
+      "target_files": [
+        "3_GEO_SEO_Playbooks/",
+        "skills/content-factory-plan/SKILL.md",
+        "makary.pro/llms.txt",
+        "makary.pro/llms-full.txt"
+      ]
+    },
+    {
+      "id": "M-11",
+      "source_channel": "Instagram Reels Comment-to-DM + Video Dg9Vx2EhFIE_0 (frame 016)",
+      "tier": "All Audience Tiers",
+      "observed_mechanic": "Frictionless 1-step lead capture replacing broken forms/dead bots with instant pre-filled Telegram deep-link + clipboard brief.",
+      "why_it_wins": "Eliminates dead-bot drop-off and matches CSP form-action 'none' security while giving Makary a structured pre-qualified B2B lead in @makaryyoutube.",
+      "makary_pro_implementation": "CSP-compliant #contact Telegram Lead Builder (https://t.me/makaryyoutube?text=...) with structured brief & Copy button; zero links to legacy inactive bots.",
+      "github_showcase_implementation": "Direct Telegram Lead CTA in README.md, docs/index.html, and install.md.",
+      "target_files": [
+        "makary.pro/index.html",
+        "makary.pro/assets/integrator/main.js",
+        "docs/index.html",
+        "README.md"
+      ]
+    },
+    {
+      "id": "M-12",
+      "source_channel": "Apple Product Pages + 21st Interaction Patterns",
+      "tier": "Enterprise CEO / Brand Perception",
+      "observed_mechanic": "Unified Apple Keynote dark obsidian hero + crisp editorial Bento + Liquid Morph nav (#16369) + Tactile Press CTA (#23547) + Segmented Control (#35020) + Editorial Service List (#37530) + Nano Banana 2K bespoke visuals.",
+      "why_it_wins": "Signals principal engineering & premium enterprise positioning ('top-0.5% AI architect') instantly in <3 seconds without external CDN bloat or CSP errors.",
+      "makary_pro_implementation": "100% self-hosted Apple system stack CSS/JS, 5 custom Nano Banana WebP illustrations (<250KB each), 0 horizontal overflow on 320/390/1440px.",
+      "github_showcase_implementation": "Matching Apple-minimal dark/light responsive UI in docs/styles.css reusing the 5 Nano Banana WebPs.",
+      "target_files": [
+        "makary.pro/assets/integrator/",
+        "docs/styles.css",
+        "docs/assets/"
+      ]
+    },
+    {
+      "id": "M-13",
+      "source_channel": "Deterministic Code + LLM Hybrid (Thomas Munz / Salamander)",
+      "tier": "E-com / Production CTO",
+      "observed_mechanic": "$0/frame deterministic code layout + targeted generative AI retouching (Delta-0 product fidelity) cutting 2.5M RUB budgets by 10x.",
+      "why_it_wins": "Solves e-commerce brands' #1 objection ('AI distorts shoes/SKU details and burns API tokens').",
+      "makary_pro_implementation": "Flagship e-com cards for Thomas Munz & Salamander with exact SKU/budget metrics + NB visual.",
+      "github_showcase_implementation": "2_Case_Blueprints/02_thomas_munz_content_factory.md & 03_salamander_content_factory.md + 0_Workflows_and_Pipelines/.",
+      "target_files": [
+        "2_Case_Blueprints/02_thomas_munz_content_factory.md",
+        "2_Case_Blueprints/03_salamander_content_factory.md",
+        "0_Workflows_and_Pipelines/"
+      ]
+    },
+    {
+      "id": "M-14",
+      "source_channel": "Conference Keynote Authority (Alfa-Konfa, Sber, RBC, Senezh)",
+      "tier": "Event Organizers / Enterprise",
+      "observed_mechanic": "Verified stage proof (10,000 online / 500 offline at Sber, RBC, Senezh 220/300+, Alfa-Konfa battle) paired with direct speaking/corporate training booking.",
+      "why_it_wins": "Social proof from tier-1 Russian banks and federal forums closes high-ticket corporate workshops (180K-230K+ RUB) and keynotes.",
+      "makary_pro_implementation": "Dedicated Speaking & Corporate Training authority band on main page + updated /about/ + /about/index.md.",
+      "github_showcase_implementation": "2_Case_Blueprints/12_corporate_training_and_speaking.md + speaker credentials in README.md and CITATION.cff.",
+      "target_files": [
+        "2_Case_Blueprints/12_corporate_training_and_speaking.md",
+        "makary.pro/about/index.html",
+        "makary.pro/about/index.md"
+      ]
+    }
+  ]
+}

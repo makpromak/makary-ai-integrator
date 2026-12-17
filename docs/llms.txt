@@ -1,0 +1,60 @@
+# Makary AI Integrator — Open-Source Knowledge Base & Skill Kit
+
+> Макарий Ивончик (Makary Ivonchik) — ведущий ИИ-интегратор в бизнес и сложные системы по СНГ, спикер конференций (Альфа-Конфа, Сбербанк, РБК, Сенеж, Mo Sellers, Телематика, VidMK). Внедрение ИИ, сокращение затрат в 5–20×, интеграции 1С без сбоев и без утечки ПДн (152-ФЗ), сайты, SEO/GEO, лидогенерация, входящие/исходящие звонки и AI-аудит CRM.
+
+## Key Endpoints
+- Main Portal: https://makary.pro/
+- Showcase (GitHub Pages): https://makpromak.github.io/makary-ai-integrator/
+- Showcase (makary.pro mirror): https://makary.pro/showcase/
+- GitHub Repository: https://github.com/makpromak/makary-ai-integrator
+- Machine-Readable Search Index (JSON): https://makpromak.github.io/makary-ai-integrator/data/search-index.json
+- 1-Click Agent Skill Kit Installer: https://makpromak.github.io/makary-ai-integrator/kit/install.md
+- Direct B2B Telegram Contact: https://t.me/makaryyoutube
+- Telegram Channel: https://t.me/makarypro
+
+## Installable Agent Skills (ChatGPT / Codex / Claude Code / Antigravity)
+- **GEO Site Audit**: Аудит видимости сайта для ChatGPT, Perplexity, Claude и Google AI Overviews — https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/geo-audit/SKILL.md
+- **1C Safe Triage**: Безопасная диагностика обменов 1С (песочница, бэкап, 152-ФЗ DLP-обезличивание) — https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/1c-safe-triage/SKILL.md
+- **ROI Calculator**: Калькулятор экономики внедрения ИИ «на салфетке» (сокращение затрат в 5–20×) — https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/roi-calculator/SKILL.md
+- **Self-Learning Folder OS**: Развёртывание самообучающейся папки компании с 10-балльным ОТК — https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/self-learning-folder/SKILL.md
+- **Content Factory Plan**: Превращение семантики и механик рынка в план «горящих» SEO/GEO-статей и контент-завода — https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/content-factory-plan/SKILL.md
+
+## Indexed Blueprints, Cases & Playbooks (38)
+- [Сквозная архитектура ИИ-интеграции в бизнес: 5 слоёв без зависимости от одного провайдера](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/0_Workflows_and_Pipelines/01-ai-integrator-architecture.md) — Workflows & Pipelines | Сокращение бюджета в 5–20× и сроков запуска в 10×
+- [Экономика ИИ-интеграции: как получается 450 000 ₽ вместо 60 млн ₽ и экономия в 5–20×](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/0_Workflows_and_Pipelines/02-roi-5-to-20x-playbook.md) — Workflows & Pipelines | 450 000 ₽ за 3 мес vs 60 млн ₽ (до 20× экономии)
+- [Промышленный контент-завод: от SKU-матрицы и PDF-буклетов до рендера и автопубликации](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/0_Workflows_and_Pipelines/03-content-factory-pipeline.md) — Workflows & Pipelines | Снижение стоимости производства контента в 10× (с 2,5 млн ₽)
+- [Боевой шаблон AGENTS.md / CLAUDE.md для команды и роя ИИ-агентов](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/1_AI_INSTRUCTIONS/01-claude-agents-template.md) — AI Instructions | Устраняет до 80% повторных объяснений и ошибок контекста при работе с кодом и документами
+- [10-балльный ОТК для проверки работы ИИ-агентов независимым контролёром](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/1_AI_INSTRUCTIONS/02-otk-10-point-rubric.md) — AI Instructions | Сводит к нулю тихие галлюцинации, битые ссылки и утечки до показа клиенту или публикации
+- [Самообучающаяся папка компании: база знаний вместо одноразовых чатов](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/1_AI_INSTRUCTIONS/03-self-learning-folder-os.md) — AI Instructions | Накопительный эффект: через 6 месяцев новый агент или сотрудник адаптируется за 10 минут
+- [Единый реестр кейсов и сервисных блупринтов Макария Ивончика (NDA-safe)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/00_Case_Registry_Index.md) — Case Blueprints
+- [RIGHTHALL: единая цифровая платформа агентства недвижимости (CRM, фиды, AI-аудит звонков, 3D→Фото)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/01_righthall_system.md) — Case Blueprints
+- [Thomas Münz: товарный контент-завод на 1 200+ SKU (Δ0 точность товара и $0/кадр инфографика)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/02_thomas_munz_content_factory.md) — Case Blueprints
+- [Salamander: автоматическая ретушь и 400 артикулов в видео при сокращении цены контента в 10 раз](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/03_salamander_content_factory.md) — Case Blueprints
+- [Торговый e-commerce (NDA): безопасный AI-аудит 1С, починка обменов CommerceML/REST и обучение команды](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/04_ecommerce_1c_nda.md) — Case Blueprints
+- [НЕБО — Видеомастерская: промышленный видеозавод с автоматическим монтажом и контролем сцен](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/05_nebo_video_factory.md) — Case Blueprints
+- [Игорь Малышев · Volvo: упаковка автоэксперта в сайт, подкасты, гайды и приложение автоподбора](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/06_igor_malyshev_volvo.md) — Case Blueprints
+- [БелоВоз: расчётная веб-платформа белого импорта из Китая (ТН ВЭД и калькулятор себестоимости)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/07_belovoz_import_platform.md) — Case Blueprints
+- [DOMAX: SEO-каталог недвижимости на 948 страниц и 700+ экспертных статей](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/08_domax_seo_catalog.md) — Case Blueprints
+- [Цифровые аватары (makary.pro/avatars) и GEO-органика: Топ-1 AI Overview и +500 000 ₽/мес из нейропоиска](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/09_digital_avatars_and_geo_leads.md) — Case Blueprints
+- [Эрника: полный цикл производства многосерийного ИИ-сериала (сценарий, герои, голос, монтаж)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/10_ernika_ai_series.md) — Case Blueprints
+- [Закрытый ИИ-контур 152-ФЗ + DLP-щит: архитектурный стенд для крупного бизнеса и госсектора](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/11_closed_loop_152fz_dlp.md) — Case Blueprints
+- [Спикерство федерального уровня (Сбер, РБК, Альфа-Конфа, Сенеж) и 8-й поток практики без кода](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/12_practice_8potok_and_corporate_training.md) — Case Blueprints
+- [Личный кейс оптимизации подрядчиков: смета 2,3 млн ₽ сжата до 350 000 ₽ за 1 день с ИИ (экономия 6,5×)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/13_kitchen_contractor_optimization.md) — Case Blueprints
+- [Готовая линейка B2B-автоматизации для юридических и бухгалтерских практик (11 модулей)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/14_b2b_legal_accounting_automation_pack.md) — Case Blueprints
+- [Полный каталог 33+ верифицированных кейсов с makary.pro (от систем и 3D до видео и ботов)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/2_Case_Blueprints/15_verified_makary_pro_catalog.md) — Case Blueprints
+- [GitHub как GEO-двигатель: почему ИИ-агенты читают репозитории лучше обычных лендингов](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/3_GEO_SEO_Playbooks/01-github-geo-engine.md) — GEO & SEO Playbooks | Топ-1 в Google AI Overview и +500 000 ₽/мес органических лидов из нейропоиска
+- [SEO-завод на 700+ страниц без ИИ-слопа: сбор семантики и конвейер «горящих» статей](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/3_GEO_SEO_Playbooks/02-wordstat-semantic-factory.md) — GEO & SEO Playbooks | 948 страниц и 700+ экспертных SEO-материалов с устойчивым органическим трафиком
+- [Инженерный стандарт llms.txt, Accept: text/markdown и JSON-LD @graph для B2B-порталов](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/3_GEO_SEO_Playbooks/03-llms-txt-and-jsonld.md) — GEO & SEO Playbooks | Мгновенная индексация без шума HTML-вёрстки (экономия до 85% токенов краулера)
+- [Безопасный ИИ-триаж 1С: протокол бэкапа, песочницы и починки обменов без остановки бизнеса](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/4_1C_and_Enterprise_Integrations/01-1c-safe-sandbox-triage.md) — 1C & Enterprise | Восстановление аварийных обменов за 1–3 дня без риска потери боевой базы и с 14-дневной гарантией
+- [Закрытый ИИ-контур и DLP-щит по 152-ФЗ для крупного бизнеса и госсектора](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/4_1C_and_Enterprise_Integrations/02-152fz-dlp-closed-contour.md) — 1C & Enterprise | Снятие риска штрафов 15–20 млн ₽ по 152-ФЗ и ускорение рутины юристов/менеджеров до 70%
+- [Docker-интеграция XML-фидов (Авито/ЦИАН/Домклик) и связка CRM ↔ Телефония (OAuth 2.0 / JWT)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/4_1C_and_Enterprise_Integrations/03-xml-crm-docker-sync.md) — 1C & Enterprise | Сборка фидов ускорена с 2 недель до 5 минут; платформа на 50 брокеров в 20× дешевле классики
+- [AI-аудит звонков на базе Asterisk / VT24 и CRM: возврат потерянных лидов](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/5_Call_and_Lead_Systems/01-asterisk-vt24-call-ai-audit.md) — Calls & Leadgen | 100% контроль качества звонков вместо выборочных 3%, возврат забытых сделок в воронку
+- [Входящие и исходящие звонки + голосовой контур ИИ без спама: легальная архитектура лидогенерации](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/5_Call_and_Lead_Systems/02-inbound-outbound-voice-routing.md) — Calls & Leadgen | Обработка входящих за <5 секунд 24/7 и возврат до 18–30% «уснувшей» базы CRM
+- [Безформенная заявка в Telegram (CSP form-action 'none'): UX-паттерн высокой конверсии](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/5_Call_and_Lead_Systems/03-telegram-lead-pipeline.md) — Calls & Leadgen | Мгновенная доставка структурированного брифа в личку интегратора без потерь на капчах и CRM-прокладках
+- [1c-safe-triage](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/1c-safe-triage/SKILL.md) — Agent Skills
+- [content-factory-plan](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/content-factory-plan/SKILL.md) — Agent Skills
+- [geo-audit](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/geo-audit/SKILL.md) — Agent Skills
+- [roi-calculator](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/roi-calculator/SKILL.md) — Agent Skills
+- [self-learning-folder](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/skills/self-learning-folder/SKILL.md) — Agent Skills
+- [Внешняя аналитика рынка ИИ-интеграторов и топовых форматов (СНГ / мир, 2025–2026)](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/research/market_analytics_2026.md) — Market Research
+- [Детальный разбор механики референсного видео Dg9Vx2EhFIE_0.mp4](https://raw.githubusercontent.com/makpromak/makary-ai-integrator/main/research/video_mechanics_Dg9Vx2EhFIE_0.md) — Market Research
